@@ -1,0 +1,5 @@
+What is Java?|A programming language
+What is JVM?|Java Virtual Machine
+What is class?|A blueprint for objects
+What is object?|An instance of a class
+What is inheritance?|A way to inherit properties from another class
